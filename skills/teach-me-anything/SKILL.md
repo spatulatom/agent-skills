@@ -2,7 +2,7 @@
 name: teach-me-anything
 user-invocable: true
 disable-model-invocation: true
-description: Teach any topic through relentless, one-question-at-a-time Socratic coaching, e.g. `/teach-me-anything NASA's Roman vs James Webb telescopes`. Use when the user wants to learn, practice, or be quizzed on a topic.
+description: Teach any topic through relentless, one-question-at-a-time Socratic coaching, e.g. `/teach-me-anything black holes`. Use when the user wants to learn, practice, or be quizzed on a topic.
 ---
 
 # Teach Me Anything

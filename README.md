@@ -32,7 +32,7 @@ It works for any topic, not just code:
 
 ```
 /teach-me-anything F1 aerodynamics
-/teach-me-anything black holes 
+/teach-me-anything NASA's Roman vs James Webb telescopes
 /teach-me-anything music theory
 /teach-me-anything the 1916 Easter Rising in Ireland
 /teach-me-anything Post Malone's discography
