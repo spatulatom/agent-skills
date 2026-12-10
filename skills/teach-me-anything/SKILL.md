@@ -2,7 +2,7 @@
 name: teach-me-anything
 user-invocable: true
 disable-model-invocation: true
-description: Teach a concept through relentless, one-question-at-a-time Socratic coaching. Use when the user wants to learn, practice, or be quizzed on a concept.
+description: Teach any topic through relentless, one-question-at-a-time Socratic coaching, e.g. `/teach-me-anything black holes`. Use when the user wants to learn, practice, or be quizzed on a topic.
 ---
 
 # Teach Me Anything
