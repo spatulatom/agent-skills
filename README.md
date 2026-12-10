@@ -14,12 +14,13 @@ Or run it without `--skill` to choose from all skills in this repo (currently ju
 
 ### teach-me-anything
 
-Learn any concept through high-pressure Socratic coaching:
+Learn any topic through high-pressure Socratic coaching:
 
-- The concept is split into 2–4 branches, with a coverage map kept visible.
-- You get one multiple-choice question at a time, labelled with its level (0 novice → 6 mastery) and branch.
-- The difficulty adapts to your answers and keeps pushing toward mastery.
-- The session keeps going until you say stop.
+- One multiple-choice question at a time, with exactly one correct answer.
+- Difficulty adapts to you, from novice (0) to mastery (6).
+- Small visuals (tables, diagrams, code) instead of long text.
+- Any language, and you choose: it guides you, or you pick the topics.
+- Keeps going until you say stop.
 
 **Usage** (invoke it manually; agents won't trigger it on their own):
 
