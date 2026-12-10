@@ -22,15 +22,17 @@ Learn any concept through high-pressure Socratic coaching:
 **Usage** (invoke it manually; agents won't trigger it on their own):
 
 ```
-/teach-me-anything JavaScript closures
+/teach-me-anything probability vs statistics
 ```
 
 It works for any topic, not just code:
 
 ```
 /teach-me-anything F1 aerodynamics
-/teach-me-anything black holes
+/teach-me-anything black holes 
 /teach-me-anything music theory
+/teach-me-anything the French Revolution
+/teach-me-anything Post Malone's discography
 ```
 
 ## License
