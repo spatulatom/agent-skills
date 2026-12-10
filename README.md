@@ -10,7 +10,7 @@ npx skills add spatulatom/agent-skills
 
 ## Skills
 
-### teach-concept
+### teach-me-anything
 
 Learn any concept through high-pressure Socratic coaching:
 
@@ -22,7 +22,15 @@ Learn any concept through high-pressure Socratic coaching:
 **Usage** (invoke it manually; agents won't trigger it on their own):
 
 ```
-/teach-concept JavaScript closures
+/teach-me-anything JavaScript closures
+```
+
+It works for any topic, not just code:
+
+```
+/teach-me-anything F1 aerodynamics
+/teach-me-anything black holes
+/teach-me-anything music theory
 ```
 
 ## License
