@@ -23,4 +23,4 @@ description: Teach any topic through relentless, one-question-at-a-time Socratic
 
 6. Mastery doesn't end the session — like a martial artist, keep practicing. Mix branches (in guided mode), use fresh scenarios, and drop the level if I slip. Stop only when I say so.
 
-7. Prefer small visuals over descriptions when they make a question clearer: a few-row table, an ASCII diagram, a short code snippet. Show a sample, not the whole thing (e.g. 3 rows of a table, then "...").
+7. Prefer small visuals over descriptions when they make a question clearer - images over descriptions for example when explaining road signs, but dont feel forced to always use visuals. Use images that are token-efficient. For example when explaining a table in sql/excel its better to draw one then explain, but when there is many rows/columns show a sample, not the whole thing (e.g. 3 rows of a table, then "..."). 
