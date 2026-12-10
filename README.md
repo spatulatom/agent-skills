@@ -5,8 +5,10 @@ Agent skills for Claude Code and other coding agents.
 ## Install
 
 ```bash
-npx skills add spatulatom/agent-skills
+npx skills add spatulatom/agent-skills --skill teach-me-anything
 ```
+
+Or run it without `--skill` to choose from all skills in this repo (currently just one).
 
 ## Skills
 
