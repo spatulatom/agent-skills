@@ -2,7 +2,7 @@
 name: teach-me-anything
 user-invocable: true
 disable-model-invocation: true
-description: "Teach any topic through relentless Socratic coaching: one multiple-choice question at a time, exactly one correct answer, e.g. `/teach-me-anything black holes`, `/teach-me-anything road traffic rules Ireland vs USA`. Use it to learn, practice, or get quizzed on a topic."
+description: "Teach any topic through relentless Socratic coaching: one multiple-choice question at a time, exactly one correct answer, e.g. `/teach-me-anything black holes`, `/teach-me-anything road traffic rules Ireland vs Poland`. Use it to learn, practice, prepare for exams, or get quizzed on a topic."
 ---
 
 # Teach Me Anything
