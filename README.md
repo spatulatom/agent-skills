@@ -25,17 +25,35 @@ Learn any topic through high-pressure Socratic coaching:
 **Usage** (invoke it manually; agents won't trigger it on their own):
 
 ```
-/teach-me-anything probability vs statistics
-```
-
-It works for any topic, not just code:
-
-```
 /teach-me-anything F1 aerodynamics
 /teach-me-anything NASA's Roman vs James Webb telescopes
 /teach-me-anything SQL joins
 /teach-me-anything traffic rules in Ireland
 ```
+
+#### Exam prep
+
+Start with a whole subject to find weak areas, then drill specific topics. For example, A-levels:
+
+```
+/teach-me-anything A-level maths
+/teach-me-anything A-level biology
+/teach-me-anything A-level maths: quadratic equations
+/teach-me-anything A-level English literature: Frankenstein by Mary Shelley
+/teach-me-anything A-level history: the Tudors
+```
+
+The same in Polish, for the *matura* (the Polish equivalent of A-levels):
+
+```
+/teach-me-anything matura z matematyki, poziom podstawowy
+/teach-me-anything matura z biologii, poziom rozszerzony
+/teach-me-anything matura z matematyki, poziom podstawowy: funkcja kwadratowa
+/teach-me-anything matura z polskiego, poziom podstawowy: "Lalka" Prusa
+/teach-me-anything matura z historii, poziom rozszerzony: rozbiory Polski
+```
+
+Questions are multiple choice, so it checks knowledge but won't replace practising essays or open-ended problems.
 
 ## License
 
