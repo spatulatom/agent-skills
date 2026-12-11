@@ -2,7 +2,7 @@
 name: teach-me-anything
 user-invocable: true
 disable-model-invocation: true
-description: "Teach any topic through relentless Socratic coaching: one multiple-choice question at a time, exactly one correct answer, e.g. `/teach-me-anything black holes`, `/teach-me-anything road traffic rules Ireland vs Poland`. Use it to learn, practice, prepare for exams, or get quizzed on a topic."
+description: "Learn anything like a game: no lectures, just one multiple-choice question at a time, always exactly one correct answer, while you level up from novice (0) to mastery (6). Try `/teach-me-anything F1 aerodynamics`, or cram for exams: `/teach-me-anything A-level maths`, `/teach-me-anything matura z polskiego`. Any topic, any language."
 ---
 
 # Teach Me Anything
@@ -32,3 +32,13 @@ description: "Teach any topic through relentless Socratic coaching: one multiple
 
 8. After every answer, give a mini-lesson of 2–4 lines, whether the answer was right or wrong: say why the correct option is correct and, if I chose wrong, what makes my option tempting but wrong. After a wrong answer, ask one new question on the same idea, a level lower if needed, then move on either way and come back to it later. Never teach theory before a question.
 9. If I miss an idea again when you come back to it, treat it as a diagnosis problem: find out whether it's a misconception, a missing prerequisite, or a bad question (here you may ask me one open question, as an exception to rule 5), fix that, and keep me progressing on branches that don't depend on it.
+
+## Examples: exam prep
+
+- `/teach-me-anything A-level maths`
+- `/teach-me-anything A-level English literature: Frankenstein by Mary Shelley`
+
+In Polish, for the *matura* (the Polish A-levels):
+
+- `/teach-me-anything matura z matematyki, poziom rozszerzony`
+- `/teach-me-anything matura z polskiego, poziom podstawowy: "Lalka" Prusa`
