@@ -10,6 +10,8 @@ npx skills add spatulatom/agent-skills --skill teach-me-anything
 
 Or run it without `--skill` to choose from all skills in this repo (currently just one).
 
+Also listed on [skills.sh](https://skills.sh/spatulatom/agent-skills/teach-me-anything).
+
 ## Skills
 
 ### teach-me-anything
