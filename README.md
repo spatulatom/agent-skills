@@ -55,7 +55,7 @@ The same in Polish, for the *matura* (the Polish equivalent of A-levels):
 /teach-me-anything matura z historii, poziom rozszerzony: rozbiory Polski
 ```
 
-Questions are multiple choice, so it checks knowledge but won't replace practising essays or open-ended problems.
+Questions are multiple choice, so it checks knowledge but won't replace practising essays or open-ended problems..
 
 ## License
 
