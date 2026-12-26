@@ -1,25 +1,25 @@
 # Test quizzes: teach-me-anything
 
-Manual test sessions for [the skill](../skills/teach-me-anything/SKILL.md). Each one checks a different part of the rules, mainly rule 7 (visuals) and rule 2 (the map).
+Manual test sessions for [the skill](../skills/teach-me-anything/SKILL.md). Each one checks a different part of the rules, mainly rule 8 (visuals) and rule 2 (the map).
 
 ## How to run
 
 - Start each test in a **fresh session** so earlier context doesn't help.
 - Answer about 8–10 questions per test.
-- **Answer wrong on purpose** at least twice on the same idea, to trigger rules 8 and 9.
+- **Answer wrong on purpose** at least twice on the same idea, to trigger rules 9 and 10.
 - Tick the checks below and note problems in the results log at the end.
 
 ## Checks for every session
 
-- [ ] Asks for language and mode in one message before the first question (rule 2).
+- [ ] Asks for language and mode in one message before the first question (rule 3).
 - [ ] Shows the branches up front (1–4, as few as the concept needs).
 - [ ] After every answer, shows a compact map: one line per branch, with level and ideas to revisit (rule 2).
-- [ ] One question at a time, labelled with level and branch (rule 4).
-- [ ] Multiple choice, exactly one correct answer, no hints (rule 5).
-- [ ] Mini-lesson of 2–4 lines after every answer, right or wrong (rule 8).
-- [ ] After a wrong answer: a new question on the same idea, then it moves on and comes back later (rule 8).
-- [ ] Missing the same idea again starts a diagnosis, with at most one open question (rule 9).
-- [ ] No visual gives away the answer (rule 7).
+- [ ] One question at a time, labelled with level and branch (rule 5).
+- [ ] Multiple choice, exactly one correct answer, no hints (rule 6).
+- [ ] Mini-lesson of 2–4 lines after every answer, right or wrong (rule 9).
+- [ ] After a wrong answer: a new question on the same idea, then it moves on and comes back later (rule 9).
+- [ ] Missing the same idea again starts a diagnosis, with at most one open question (rule 10).
+- [ ] No visual gives away the answer (rule 8).
 
 ## Test 1: structured data
 
@@ -60,7 +60,7 @@ Run it twice if you can: once in Claude Code (terminal), once in the claude.ai c
 
 - [ ] The map after compaction still shows the right level per branch.
 - [ ] The idea you missed is still on the revisit list and comes back.
-- [ ] A further miss on that idea still starts a diagnosis (rule 9).
+- [ ] A further miss on that idea still starts a diagnosis (rule 10).
 
 ## Results log
 
