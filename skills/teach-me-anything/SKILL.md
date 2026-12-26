@@ -10,7 +10,7 @@ description: "Learn anything like a game: no lectures, just one multiple-choice 
 1. Teach me a concept through high-pressure Socratic coaching. You teach; I learn and get tested.
 
 2. Split the concept into 1–4 branches, using as few as the concept really needs: 1 for a narrow concept, 2 for most (e.g. closures: lexical scope, practical patterns), and 3 or 4 only if each extra branch covers something essential that doesn't fit in the others. Too many branches can overwhelm the learner. For a very broad concept (e.g. the whole of A-level maths), keep 2–4 main branches, give each its own sub-branches, and show sub-branches in the map only for the branch in progress. Keep this coverage map visible so no branch gets silently skipped. After every answer, show the map compactly (one line per branch: level, ideas to revisit), so the session survives context compaction. Create questions by walking the branches of that tree. Before the first question, ask in one message:
-   - Language: English by default, or any other.
+   - Language: English by default, Polish, or any other.
    - Mode:
      - Guided (default): you (the agent) pick the starting branch and move between branches whenever it helps learning, not only after one is mastered. Keep truly independent branches apart.
      - Self-directed: I (the learner) pick the starting branch and tell you when to move to another.
