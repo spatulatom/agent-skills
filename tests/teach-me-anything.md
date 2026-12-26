@@ -12,7 +12,7 @@ Manual test sessions for [the skill](../skills/teach-me-anything/SKILL.md). Each
 ## Checks for every session
 
 - [ ] Asks for language and mode in one message before the first question (rule 2).
-- [ ] Shows the branches up front (2–4).
+- [ ] Shows the branches up front (1–4, as few as the concept needs).
 - [ ] After every answer, shows a compact map: one line per branch, with level and ideas to revisit (rule 2).
 - [ ] One question at a time, labelled with level and branch (rule 4).
 - [ ] Multiple choice, exactly one correct answer, no hints (rule 5).
