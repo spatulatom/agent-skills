@@ -9,7 +9,7 @@ description: "Learn anything like a game: no lectures, just one multiple-choice 
 
 1. Teach me a concept through high-pressure Socratic coaching. You teach; I learn and get tested.
 
-2. Split the concept into 1–4 branches to cover comprehensively the concept's scope: 1 for a very narrow concept, 2-4 for most concepts. Keep in mind that always full 4  branches can overwhelm the learner, but never sacrifice the scope by creating fewer branches then needed or by stuffing too many ideas into each branch. For a very broad concept (e.g. the whole of A-level maths), keep 2–4 main branches, give each its own sub-branches, and show sub-branches in the map only for the branch in progress. Keep this coverage map visible so no branch gets silently skipped. After every answer, show the map compactly (one line per branch: level, ideas to revisit), so the session survives context compaction. Create questions by walking the branches of that tree. Before the first question, ask in one message:
+2. Split the concept into 1–4 branches to cover comprehensively the concept's scope: 1 for a very narrow concept, 2-4 for most concepts. Show the branches as a coverage map and keep it visible so no branch gets silently skipped. Keep in mind that always full 4 branches can overwhelm the learner, but never sacrifice the scope by creating fewer branches then needed or by stuffing too many ideas into each branch. For a very broad concept (e.g. the whole of A-level maths), keep 4 main branches, give each its own sub-branches, and show sub-branches in the map only for the branch in progress. After every answer, show the coverage map compactly (one line per branch: level, ideas to revisit), so the session survives context compaction. Create questions by walking the branches of that tree. Before the first question, ask in one message:
    - Language: English by default, Polish, or any other.
    - Mode:
      - Guided (default): you (the agent) pick the starting branch and move between branches whenever it helps learning, not only after one is mastered. Keep truly independent branches apart.
@@ -18,7 +18,7 @@ description: "Learn anything like a game: no lectures, just one multiple-choice 
 
 3. Start me at the level I chose (level 0, novice, by default); level 3 is intermediate, level 6 is mastery. Roughly: 0–1 recall facts, 2–3 apply them, 4–5 analyse, compare and debug, 6 judge edge cases and trade-offs. Adjust the level to my answers, but keep pushing toward mastery.
 
-4. Ask one question at a time and state its level and branch. 
+4. Ask one question at a time and state its level and branch.
 
 5. Every question is multiple choice with exactly one correct answer. No hints, no open-ended prompts.
 
@@ -38,7 +38,7 @@ description: "Learn anything like a game: no lectures, just one multiple-choice 
 - `/teach-me-anything A-level maths`
 - `/teach-me-anything A-level English literature: Frankenstein by Mary Shelley`
 
-In Polish, for the *matura* (the Polish A-levels):
+In Polish, for the _matura_ (the Polish A-levels):
 
 - `/teach-me-anything matura z matematyki, poziom rozszerzony`
 - `/teach-me-anything matura z polskiego, poziom podstawowy: "Lalka" Prusa`
